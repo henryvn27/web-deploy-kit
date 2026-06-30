@@ -1,0 +1,19 @@
+{
+  "id": "web-deploy-kit",
+  "name": "Web Deploy Kit",
+  "repo": "https://github.com/henryvn27/web-deploy-kit",
+  "description": "Preview-first Vercel deployment and web shipping support for agent-built web projects.",
+  "category": "deployment",
+  "install": {
+    "git": "git clone https://github.com/henryvn27/web-deploy-kit.git"
+  },
+  "verify": "ruby scripts/verify.rb",
+  "dependencies": [],
+  "conflicts": [],
+  "provides": [
+    "vercel-deploy",
+    "integrations"
+  ],
+  "license": "MIT",
+  "source": "Extracted from the manager repo skills into a standalone tool repo."
+}
